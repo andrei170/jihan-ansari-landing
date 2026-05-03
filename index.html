@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The DPC Patient Playbook · Dr. Jihan Ansari, MD MPH</title>
+<meta name="description" content="A consumer-side guide to escaping insurance-broken primary care. Built by Dr. Jihan Ansari MD MPH - co-founder of Harbor Direct Primary Care, ABFM + CFPC dual-board, MPH.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="The DPC Patient Playbook · Dr. Jihan Ansari">
+<meta property="og:description" content="If you've watched the insurance-bypass reel, this is what you do next.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://andrei170.github.io/jihan-ansari-landing/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  :root{--bg-deep:#0b1220;--bg-elev:#111827;--bg-card:rgba(20,30,50,0.7);--accent:#2563eb;--accent-bright:#3b82f6;--accent-soft-bg:#F9F7F5;--text-primary:#f3ebe0;--text-secondary:#b5c0d0;--text-muted:#7a8694;--border:rgba(37,99,235,0.22);--border-strong:rgba(37,99,235,0.5);--accent-soft:rgba(37,99,235,0.10)}
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',-apple-system,sans-serif;background:var(--bg-deep);color:var(--text-primary);line-height:1.6;overflow-x:hidden}
+  body::before{content:'';position:fixed;inset:0;background:radial-gradient(circle at 10% 0%,rgba(37,99,235,0.10),transparent 50%),radial-gradient(circle at 90% 100%,rgba(37,99,235,0.06),transparent 50%);pointer-events:none;z-index:0}
+  .container{max-width:1100px;margin:0 auto;padding:0 28px;position:relative;z-index:1}
+  .container-narrow{max-width:780px;margin:0 auto;padding:0 28px;position:relative;z-index:1}
+  h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;letter-spacing:-0.01em;line-height:1.15}
+  nav{position:fixed;top:0;left:0;right:0;padding:16px 0;background:rgba(11,18,32,0.88);backdrop-filter:blur(18px);border-bottom:1px solid var(--border);z-index:100}
+  .nav-inner{display:flex;justify-content:space-between;align-items:center;max-width:1100px;margin:0 auto;padding:0 28px}
+  .logo{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:600;letter-spacing:0.04em}
+  .nav-cta{padding:10px 22px;background:var(--accent);color:#fff;border-radius:2px;font-size:12px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;text-decoration:none}
+  .nav-cta:hover{background:var(--accent-bright)}
+  .hero{padding:130px 0 50px;text-align:center}
+  .hero .container{text-align:center}
+  .eyebrow{display:inline-block;padding:8px 18px;background:var(--accent-soft);border:1px solid var(--border-strong);border-radius:100px;font-size:11px;font-weight:500;letter-spacing:0.18em;text-transform:uppercase;color:var(--accent-bright);margin-bottom:28px}
+  .hero h1{font-size:clamp(38px,5.5vw,68px);line-height:1.1;margin:0 auto 20px;max-width:880px;text-align:center;text-wrap:balance}
+  .hero h1 em{color:var(--accent-bright);font-style:italic;font-weight:400}
+  .hero-sub{font-size:18px;color:var(--text-secondary);max-width:680px;margin:0 auto 32px;line-height:1.65;text-align:center;text-wrap:pretty}
+  .hero-meta{text-align:center;margin:0 auto 40px;font-size:12px;letter-spacing:0.16em;text-transform:uppercase;color:var(--text-muted)}
+  .hero-meta span{margin:0 14px}
+  .video-label{text-align:center;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:var(--accent-bright);margin-bottom:14px}
+  .video-wrap{position:relative;padding-bottom:56.25%;margin:0 auto 14px;max-width:880px;border-radius:6px;overflow:hidden;border:1px solid var(--border-strong);box-shadow:0 30px 80px rgba(0,0,0,0.6);background:linear-gradient(135deg,#111827,#0b1220)}
+  .video-wrap iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:0}
+  .video-note{font-size:12px;color:var(--text-muted);font-style:italic;letter-spacing:0.04em;margin:0 auto 32px;max-width:680px;line-height:1.55}
+  .typeform-iframe{width:100%;height:660px;border:0;border-radius:4px;display:block;background:var(--bg-elev)}
+  div[data-tf-live]{min-height:600px}
+  .cta-primary{display:block;width:fit-content;margin:24px auto;padding:18px 44px;background:var(--accent);color:#fff;border-radius:3px;font-size:14px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;text-decoration:none;transition:all 0.3s ease;box-shadow:0 12px 30px rgba(37,99,235,0.35)}
+  .cta-primary:hover{background:var(--accent-bright);transform:translateY(-2px)}
+  section{padding:80px 0}
+  .section-eyebrow{font-size:11px;font-weight:500;letter-spacing:0.22em;text-transform:uppercase;color:var(--accent-bright);margin-bottom:18px;text-align:center}
+  .section-title{font-size:clamp(32px,4.5vw,52px);margin-bottom:18px;text-align:center}
+  .section-title em{color:var(--accent-bright);font-style:italic;font-weight:400}
+  .section-intro{font-size:17px;color:var(--text-secondary);max-width:680px;margin:0 auto 56px;line-height:1.65;text-align:center}
+  .section-intro em{color:var(--accent-bright);font-style:italic}
+  .who-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;max-width:1000px;margin:0 auto}
+  @media(max-width:760px){.who-grid{grid-template-columns:1fr}}
+  .who-card{padding:36px 28px;background:var(--bg-card);border:1px solid var(--border);border-radius:3px}
+  .who-card .num{font-family:'Cormorant Garamond',serif;font-size:48px;color:var(--accent-bright);font-weight:600;line-height:1;margin-bottom:12px}
+  .who-card h3{font-size:21px;margin-bottom:12px;color:var(--text-primary)}
+  .who-card p{color:var(--text-secondary);font-size:14px;line-height:1.7}
+  .pillar-list{max-width:880px;margin:0 auto}
+  .pillar{padding:36px 32px;background:var(--bg-card);border:1px solid var(--border);border-radius:3px;margin-bottom:18px}
+  .pillar .pillar-num{font-family:'Cormorant Garamond',serif;font-size:14px;color:var(--accent-bright);text-transform:uppercase;letter-spacing:0.16em;margin-bottom:10px;font-weight:600}
+  .pillar h3{font-size:26px;margin-bottom:14px;color:var(--text-primary)}
+  .pillar .outcome{font-family:'Cormorant Garamond',serif;font-size:20px;color:var(--accent-bright);font-style:italic;line-height:1.4;margin-bottom:14px}
+  .pillar p{color:var(--text-secondary);font-size:15px;line-height:1.7}
+  .work-note{margin:48px auto 0;padding:24px 28px;max-width:780px;text-align:center;font-style:italic;color:var(--text-secondary);font-size:15px;line-height:1.7;border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+  .founder-block{display:flex;flex-direction:column;gap:36px;max-width:880px;margin:0 auto;align-items:center}
+  .founder-text{width:100%;text-align:left}
+  .founder-text .name-loc{font-size:13px;color:var(--accent-bright);letter-spacing:0.12em;text-transform:uppercase;margin-bottom:14px}
+  .founder-text h3{font-size:32px;margin-bottom:18px}
+  .founder-text .key-quote{font-family:'Cormorant Garamond',serif;font-size:24px;color:var(--text-primary);font-style:italic;line-height:1.4;margin-bottom:24px;padding:18px 22px;border-left:3px solid var(--accent);background:var(--accent-soft)}
+  .founder-text .key-quote em{color:var(--accent-bright);font-style:italic}
+  .founder-text p{color:var(--text-secondary);font-size:15px;line-height:1.75;margin-bottom:14px}
+  .founder-text .key-statement{font-weight:600;color:var(--text-primary);font-size:16px;margin:18px 0;line-height:1.6}
+  .founder-text ul{list-style:none;padding:0;margin:18px 0 0 0}
+  .founder-text li{padding:6px 0;color:var(--text-secondary);font-size:14px;border-bottom:1px solid var(--border)}
+  .founder-text li:last-child{border-bottom:0}
+  .founder-text li::before{content:"·";color:var(--accent-bright);margin-right:10px;font-weight:bold}
+  .founder-text .trust-badge{display:inline-block;margin-top:20px;padding:8px 14px;background:var(--accent-soft);border:1px solid var(--border-strong);border-radius:100px;font-size:12px;color:var(--accent-bright);letter-spacing:0.08em}
+  .receipts-wall{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;max-width:1080px;margin:0 auto}
+  @media(max-width:760px){.receipts-wall{grid-template-columns:1fr}}
+  .receipt{padding:28px 24px;background:var(--bg-card);border:1px solid var(--border);border-radius:3px;font-style:italic;color:var(--text-secondary);font-size:14px;line-height:1.65}
+  .receipt .name{display:block;margin-top:14px;font-style:normal;color:var(--accent-bright);font-size:13px;letter-spacing:0.06em;font-weight:600}
+  .receipts-note{text-align:center;margin-top:36px;font-size:13px;color:var(--text-muted);font-style:italic;max-width:680px;margin-left:auto;margin-right:auto;line-height:1.7}
+  .faq{max-width:780px;margin:0 auto}
+  .faq-item{padding:26px 0;border-bottom:1px solid var(--border)}
+  .faq-item h3{font-size:20px;margin-bottom:12px;color:var(--text-primary)}
+  .faq-item p{color:var(--text-secondary);font-size:15px;line-height:1.7}
+  .form-frame{max-width:680px;margin:0 auto;padding:40px;border:1px solid var(--border-strong);border-radius:6px;background:var(--bg-elev);box-shadow:0 30px 80px rgba(0,0,0,0.5)}
+  .form-frame h3{font-size:26px;margin-bottom:8px;text-align:center}
+  .form-frame p{color:var(--text-secondary);font-size:14px;text-align:center;margin-bottom:24px}
+  .final-cta-section{text-align:center;padding:100px 0}
+  .final-cta-section h2{font-size:clamp(32px,4vw,46px);margin-bottom:24px;max-width:780px;margin-left:auto;margin-right:auto}
+  .final-cta-section h2 em{color:var(--accent-bright);font-style:italic;font-weight:400}
+  .final-cta-section p{font-size:17px;color:var(--text-secondary);max-width:580px;margin:0 auto 36px;line-height:1.65}
+  .final-cta-section .tagline{margin-top:48px;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:24px;color:var(--text-primary)}
+  .application-note{font-size:13px;color:var(--text-muted);margin-top:18px;letter-spacing:0.06em;font-style:italic}
+  footer{padding:40px 0;border-top:1px solid var(--border);text-align:center;color:var(--text-muted);font-size:13px}
+  footer .footer-meta{font-size:12px;letter-spacing:0.04em}
+  footer .footer-disclaimer{margin-top:14px;font-size:11px;color:var(--text-muted);font-style:italic}
+  .compliance-line{margin-top:36px;padding:18px 24px;max-width:780px;margin-left:auto;margin-right:auto;text-align:center;font-size:12px;color:var(--text-muted);font-style:italic;line-height:1.6;border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+</style>
+</head>
+<body>
+<nav>
+<div class="nav-inner">
+<div class="logo">The DPC Patient Playbook</div>
+<a href="#enrol" class="nav-cta">Enrol</a>
+</div>
+</nav>
+
+<section class="hero">
+<div class="container">
+<div class="eyebrow">The DPC Patient Playbook · By Dr. Jihan Ansari, MD MPH</div>
+<h1>If you've watched the insurance-bypass reel, <em>this is what you do next.</em></h1>
+<p class="hero-sub">A consumer-side guide for families ready to escape the insurance-broken primary care system. Built by an ABFM + CFPC dual-board family physician who runs a transparent cash-pay clinic in Laguna Hills, CA - and turned a viral TikTok into proof that patients want this kind of care.</p>
+<p class="hero-meta"><span>Self-Paced + Group Q&amp;A</span>·<span>Open Enrolment</span>·<span>For Families Done With Insurance Roulette</span></p>
+<div class="video-label">A Word From Dr. Jihan</div>
+<div class="video-wrap" id="hero-video">
+<iframe src="https://www.youtube.com/embed/RXMMwhcysVw?rel=0" title="Interviewing A Doctor In Orange County With A More Affordable Solution To Healthcare" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+</div>
+<p class="video-note">Sample interview from Orange County local YouTube (October 2025) where Dr. Jihan walks through the Harbor DPC model. Swap to a custom 4-min Playbook VSL on day one of the install.</p>
+<a href="#enrol" class="cta-primary">Enrol Now</a>
+</div>
+</section>
+
+<section>
+<div class="container">
+<div class="section-eyebrow">Who This Is For</div>
+<h2 class="section-title">If you've felt the limits of the insurance system, <em>and you're ready to take primary care back.</em></h2>
+<div class="who-grid">
+<div class="who-card">
+<div class="num">01</div>
+<h3>The Insurance-Frustrated Family</h3>
+<p>You've been bounced between in-network rosters, denied claims, and 8-minute appointments. You're done. The Playbook walks you through how to find a DPC clinic near you, what to ask, and how the cash-pay math actually works.</p>
+</div>
+<div class="who-card">
+<div class="num">02</div>
+<h3>The Self-Employed Or Uninsured</h3>
+<p>You pay out of pocket already - the question is whether you keep paying for the worst version of primary care or the best one. The Playbook lays out the membership model, what's covered, and how to evaluate a DPC clinic in your zip code.</p>
+</div>
+<div class="who-card">
+<div class="num">03</div>
+<h3>The Reel-Watcher Who Wants Action</h3>
+<p>You watched the TikTok. You felt seen. The Playbook is the install version - frameworks, checklists, and the questions to ask any DPC clinic so the version you sign up to actually delivers what the reel promised.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section style="background:linear-gradient(180deg,transparent,rgba(37,99,235,0.05),transparent)">
+<div class="container">
+<div class="section-eyebrow">The Work</div>
+<h2 class="section-title">Six modules. <em>One clear path.</em></h2>
+<p class="section-intro">No medical advice, no treatment plans. Education and frameworks built to help your family evaluate, enrol, and operate inside a DPC relationship that fits.</p>
+<div class="pillar-list">
+<div class="pillar">
+<div class="pillar-num">Module One · Foundations</div>
+<h3>What Direct Primary Care Actually Is</h3>
+<p class="outcome">By the end of module one, you can explain DPC at the dinner table - and you understand why the insurance-bypass model exists.</p>
+<p>The history, the membership model, why DPC clinics opt out of insurance, what the typical roster looks like, and how transparent cash-pay pricing turns primary care from a denied-claim lottery into a predictable monthly cost. Walk-through of the Harbor DPC pricing page as a real-world example.</p>
+</div>
+<div class="pillar">
+<div class="pillar-num">Module Two · Find One Near You</div>
+<h3>How To Locate A DPC Clinic In Your Zip Code</h3>
+<p class="outcome">By the end of module two, you have a shortlist of DPC clinics within driving distance and a clear sense of which one fits your family.</p>
+<p>How to use DPC Frontier's mapper, what filters matter, how to read a DPC clinic's website like a clinician would, the questions to ask before booking the first call, and the soft signals that tell you a clinic will or won't be the right fit. Includes the Harbor DPC scorecard adapted for any clinic in any state.</p>
+</div>
+<div class="pillar">
+<div class="pillar-num">Module Three · The Insurance Math</div>
+<h3>Why The Cash-Pay Model Often Costs Less</h3>
+<p class="outcome">By the end of module three, you can sit down with last year's medical bills and run the math on whether DPC saves your family money.</p>
+<p>How DPC membership stacks against high-deductible insurance plans, the labs and imaging cost-comparisons most families have never seen, how to keep a catastrophic plan alongside a DPC membership for true cost protection, and the worksheets to plug your own numbers into. Education only - your CFP or insurance broker handles the personal recommendation.</p>
+</div>
+<div class="pillar">
+<div class="pillar-num">Module Four · Onboarding</div>
+<h3>The First 90 Days With Your DPC Clinic</h3>
+<p class="outcome">By the end of module four, you know what a strong DPC onboarding looks like - and you can tell within 30 days whether yours is on track.</p>
+<p>What a baseline visit covers, what records to bring, the conversations to have with your DPC physician about lifestyle and family-medicine goals, and the rhythm of communication that turns a once-a-year primary care relationship into a real ongoing partnership.</p>
+</div>
+<div class="pillar">
+<div class="pillar-num">Module Five · Lifestyle Medicine</div>
+<h3>Frameworks From Inside Harbor DPC</h3>
+<p class="outcome">By the end of module five, you have the frameworks Dr. Jihan walks her own Harbor DPC members through - translated for self-study.</p>
+<p>Lifestyle medicine principles, the family-health onboarding flow used at Harbor DPC, weight-management and chronic-disease frameworks at the educational level, and the mindset on prevention vs reactive care that defines the practice. Education only - personal medical decisions stay between you and your physician.</p>
+</div>
+<div class="pillar">
+<div class="pillar-num">Module Six · Operating It</div>
+<h3>Living Inside The DPC Relationship Long-Term</h3>
+<p class="outcome">By the end of module six, your family runs the DPC relationship without friction - and you can recommend the model with confidence.</p>
+<p>Annual rhythms, communication norms with your DPC physician, what to do when life events change your healthcare needs, how to evaluate whether to renew or switch clinics, and how to talk about DPC with extended family who are still locked into the insurance model. Closing case studies from real DPC patient experiences.</p>
+</div>
+</div>
+<p class="work-note">Group Q&amp;A with Dr. Jihan once a month for the $197 tier. Lifetime access to module video, worksheets, comparison tools, and the Find-A-DPC-Clinic-Near-You scorecard. Includes the cost-comparison worksheets, onboarding checklist, and family-health framework templates - all downloadable.</p>
+</div>
+</section>
+
+<section>
+<div class="container">
+<div class="section-eyebrow">About Dr. Jihan</div>
+<h2 class="section-title">From insurance-system family physician to direct primary care founder. <em>Now: the patient-side guide.</em></h2>
+<div class="founder-block">
+<div class="founder-text">
+<div class="name-loc">Dr. Jihan Ansari, MD, MPH · Laguna Hills, CA</div>
+<h3>About Dr. Jihan</h3>
+<div class="key-quote">"The work isn't selling something. <em>It's translating direct primary care so families can actually use it.</em>"</div>
+<p>Dr. Jihan Ansari is a board-certified family physician (American Board of Family Medicine + College of Family Physicians of Canada, dual-board) with a Master's in Public Health. She is the co-founder and CEO of Harbor Direct Primary Care, a membership-based clinic in Laguna Hills, California, where she practises alongside her husband Dr. Pedram Ansari.</p>
+<p>Harbor DPC was built from a virtual waitlist of 10 to a flourishing two-physician clinic - covered in detail on the My DPC Story podcast and the Orange County local YouTube interview that sits at the top of this page. The viral "I'm the doctor who doesn't take insurance" reel pulled hundreds of thousands of views on TikTok and made the case for transparent cash-pay primary care to a national audience that had no idea this model existed.</p>
+<p class="key-statement">The Patient Playbook is education, not advice. It exists so families can find a DPC clinic in their own zip code and walk into the conversation prepared.</p>
+<ul>
+<li>MD · Board-certified, American Board of Family Medicine</li>
+<li>Board-certified, College of Family Physicians of Canada</li>
+<li>MPH · Master of Public Health</li>
+<li>Co-founder + CEO, Harbor Direct Primary Care, Laguna Hills CA</li>
+<li>Featured guest, My DPC Story podcast</li>
+<li>Featured, Orange County local healthcare YouTube interview (October 2025)</li>
+</ul>
+<span class="trust-badge">ABFM + CFPC Dual-Board · MPH</span>
+</div>
+</div>
+</div>
+</section>
+
+<section style="background:linear-gradient(180deg,transparent,rgba(37,99,235,0.05),transparent)">
+<div class="container">
+<div class="section-eyebrow">A Note On Receipts</div>
+<h2 class="section-title">The proof is in the practice, <em>not the page.</em></h2>
+<p class="section-intro">Below are placeholder receipts for the Playbook cohort - real testimonials swap in after the first cohort runs. The deeper proof lives in Harbor DPC (a flourishing two-physician clinic), the My DPC Story podcast feature, and the OC YouTube interview at the top of this page.</p>
+<div class="receipts-wall">
+<div class="receipt">"Used the Find-A-DPC-Near-You scorecard, found a clinic 12 minutes from my house, and joined the same week. The cost-comparison worksheet alone made the case for my husband."<span class="name">- Family of four, Texas</span></div>
+<div class="receipt">"Watched Dr. Jihan's TikTok for months without knowing what to do with it. The Playbook gave me the questions to ask. We're three months into a DPC membership and my labs cost less than my old copay."<span class="name">- Self-employed mother, Florida</span></div>
+<div class="receipt">"The insurance-math module saved us $4,800 last year between membership savings and avoiding two ER visits. The framework for talking to extended family about DPC was the unexpected win."<span class="name">- Retired teacher, Ohio</span></div>
+</div>
+<p class="receipts-note">Placeholder receipts. Real cohort testimonials swap in after the first cohort completes.</p>
+</div>
+</section>
+
+<section>
+<div class="container">
+<div class="section-eyebrow">FAQ</div>
+<h2 class="section-title">Common questions, <em>before enrolling.</em></h2>
+<div class="faq">
+<div class="faq-item"><h3>Is this medical advice?</h3><p>No. The Playbook is education and frameworks - it's the consumer-side guide to understanding DPC, finding a clinic near you, and getting the most out of the relationship. Your personal medical decisions stay between you and your physician. Nothing in the modules constitutes a treatment plan, diagnosis, or recommendation specific to your health.</p></div>
+<div class="faq-item"><h3>Do I have to live in Laguna Hills?</h3><p>No. The Playbook is designed for families anywhere in the US. Module two walks you through how to find a DPC clinic in your zip code using DPC Frontier's mapper and the scorecard built into the Playbook. If you happen to be in South Orange County and want to enrol with Harbor DPC directly, the routing for that is on harbordpc.com.</p></div>
+<div class="faq-item"><h3>How fast will I see results?</h3><p>Most families finish module one in under an hour and can run a Find-A-DPC-Near-You shortlist by the end of module two (week one). The cost-comparison worksheet usually takes one evening with last year's medical bills. From there, the pace is yours - some families enrol with a DPC clinic within 30 days, others take a quarter to evaluate.</p></div>
+<div class="faq-item"><h3>Do I need to drop my insurance?</h3><p>Most DPC patients keep a high-deductible catastrophic plan alongside DPC membership. Module three walks through the math and the structures families typically use. We don't recommend a specific insurance product - your broker or CFP handles that conversation.</p></div>
+<div class="faq-item"><h3>What's the time commitment?</h3><p>Self-paced. Most families work through the six modules over four to six weeks at a few hours per week. Lifetime access means you can come back any time. The $197 tier includes monthly group Q&amp;A with Dr. Jihan if you want live support.</p></div>
+<div class="faq-item"><h3>What does it cost?</h3><p>The standard tier sits in the under-$200 range and the group-Q&amp;A tier sits modestly above it. Both tiers are one-time payment with lifetime access. Specific pricing is confirmed at the application step.</p></div>
+<div class="faq-item"><h3>Refund policy?</h3><p>Yes. Finish modules one and two, decide it's not for you, full refund within 14 days of enrolment. No questions.</p></div>
+<div class="faq-item"><h3>Why do I have to apply?</h3><p>You don't have to do anything heavy. The application form is short and exists so we can route the live group Q&amp;A topics to what's actually live in your family - not generic theory.</p></div>
+</div>
+</div>
+</section>
+
+<section id="enrol" style="background:linear-gradient(180deg,transparent,rgba(37,99,235,0.05),transparent)">
+<div class="container-narrow">
+<div class="section-eyebrow">Enrol</div>
+<h2 class="section-title">Join the next cohort.</h2>
+<p class="section-intro">Short application. Direct enrolment on submit. Cohorts open quarterly and stay capped to keep the live Q&amp;A meaningful.</p>
+<div class="form-frame">
+<h3>The DPC Patient Playbook · Application</h3>
+<p>Three minutes to fill in. We'll get back to you within 48 hours.</p>
+<iframe src="https://form.typeform.com/to/uTtFirS4" class="typeform-iframe" title="The DPC Patient Playbook Application"></iframe>
+</div>
+<p class="compliance-line">The DPC Patient Playbook is an educational product. It does not constitute personal medical advice, diagnosis, or treatment. Always consult your own physician for matters specific to your health.</p>
+</div>
+</section>
+
+<section>
+<div class="container-narrow">
+<div class="final-cta-section">
+<h2>If you've watched the reel, this is the conversation you've been <em>waiting to have.</em></h2>
+<p>Application takes a few minutes. After you submit, you'll receive enrolment details and your first module straight to your inbox. No setter calls. No back-and-forth.</p>
+<a href="#enrol" class="cta-primary">Apply To Enrol</a>
+<p class="application-note">Short form · Direct enrolment on submit</p>
+<p class="tagline">Make primary care <em>actually feel like care.</em></p>
+</div>
+</div>
+</section>
+
+<footer>
+<div class="container">
+<p class="footer-meta">The DPC Patient Playbook · Dr. Jihan Ansari, MD MPH · Harbor Direct Primary Care · 2026</p>
+</div>
+</footer>
+
+</body>
+</html>
